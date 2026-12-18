@@ -1,2 +1,2 @@
 PyQt6==6.12.0
-howlongtobeatpy==1.0.24
+howlongtobeatpy==1.0.25
